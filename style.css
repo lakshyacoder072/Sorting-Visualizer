@@ -1,0 +1,15 @@
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+#array {
+    margin: 20px;
+}
+
+.bar {
+    width: 20px;
+    display: inline-block;
+    margin: 1px;
+    background-color: blue;
+}
